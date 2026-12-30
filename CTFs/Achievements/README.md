@@ -38,7 +38,7 @@ This folder tracks my CTF platform profiles and competitive cybersecurity achiev
 
 ## Achievements
 
-### Placed 338th in [Pointeroverflowctf 2026](https://pointeroverflowctf.com/).
+### Placed 338th in [Pointeroverflowctf 2026](https://pointeroverflowctf.com/)
 <p align="center">
   <a href="./POCTF%20cert.pdf">
     <img src="./POCTF.jpeg" width="600" alt="POCTF Certificate">

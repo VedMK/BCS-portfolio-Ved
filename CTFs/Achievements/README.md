@@ -41,7 +41,7 @@ This folder tracks my CTF platform profiles and competitive cybersecurity achiev
 ### Placed 384th in [Pointeroverflowctf 2026](https://pointeroverflowctf.com/).
 
 <p align="center">
-  <img src="POCTF.JPEG" width="600" height="700">
+  <img src="POCTF.jpeg" width="600" height="700">
 </p>
 
 <p align="center">

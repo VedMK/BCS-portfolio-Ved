@@ -3,5 +3,6 @@
 </p>
 
 ---
-
-### A collection of responsibly disclosed vulnerabilities and security flaws I discovered. All entries are sanitized and focus on impact, responsible reporting, and remediation.
+<p align="center">
+   A collection of responsibly disclosed vulnerabilities and security flaws I discovered. All entries are sanitized and focus on impact, responsible reporting, and remediation.
+</p>

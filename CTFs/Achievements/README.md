@@ -5,7 +5,7 @@
 ---
 
 
-## Platforms I'm majorly learning on
+## Platforms I learn on
 <p align="center">
   <a href="https://profile.hackthebox.com/profile/019eff7a-3185-7083-ad8f-1639a0dafa19?utm_medium=copy_url" target="_blank">
     <img src="https://img.shields.io/badge/-HackTheBox-%239FEF00?style=for-the-badge&logo=hackthebox&logoColor=white">
@@ -38,10 +38,13 @@ This folder tracks my CTF platform profiles and competitive cybersecurity achiev
 
 ## Achievements
 
-<1000 rank in [ctf.osint.industries](https://ctf.osint.industries).
+### Placed 384th in [Pointeroverflowctf 2026](https://pointeroverflowctf.com/).
 
 <p align="center">
-  <img src="Progress1.png" width="600" height="700">
+  <img src="POCTF.JPEG" width="600" height="700">
 </p>
 
-
+<p align="center">
+  Proof of participation
+  <img src="POCTF cert.pdf" width="600" height="700">
+</p>

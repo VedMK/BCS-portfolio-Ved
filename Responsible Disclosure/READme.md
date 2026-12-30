@@ -11,13 +11,12 @@
 ---
 
 ## Entry 1
-**Organization:** Physics Wallah
-
-**Vulnerability / Flaw:** Excessive Data Exposure via Misconfigured API Endpoint
-**Severity:** Low
-**Discovered:** December 21, 2026
-**Reported:** December 23, 2026
-**Status:** Fixed (no formal acknowledgment received)
+- **Organization:** Physics Wallah 
+- **Vulnerability / Flaw:** Excessive data exposure via misconfigured API endpoint 
+- **Severity:** Low 
+- **Discovered:** December 21, 2026 
+- **Reported:** December 23, 2026 
+-**Status:** Fixed (no formal acknowledgment received) 
 
 ### Summary
 The API endpoint responsible for delivering leaderboard data for live classes included students registered mobile numbers in its JSON response. Inspecting network traffic in browser Developer Tools exposed those fields directly to the client.

@@ -11,7 +11,7 @@
 ---
 
 ## Entry 1
-**Organization:** Physics Wallah
+**Organization:** Physics Wallah\n
 **Vulnerability / Flaw:** Excessive Data Exposure via Misconfigured API Endpoint
 **Severity:** Low
 **Discovered:** December 21, 2026
